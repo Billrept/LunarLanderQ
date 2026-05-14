@@ -1,7 +1,7 @@
 # LunarLanderQ
 
 Quantum reinforcement learning experiments for `LunarLander-v3` using
-PennyLane, PyTorch, Gymnasium, and Qiskit.
+PennyLane, PyTorch, Gymnasium, and NoiseRL package.
 
 The current result is the v2 QAS policy: a sparse 12-qubit circuit architecture
 found by Quantum Architecture Search, then trained with REINFORCE. The v1 dense
