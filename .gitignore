@@ -1,0 +1,32 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environments
+.quan/
+.venv/
+venv/
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Training outputs and local experiment artifacts
+runs/
+*.pth
+*.pt
+*.ckpt
+*.log
+*.csv
+*.gif
+
+# Generated analysis and assistant transcripts
+graphify-out/
+.graphify_python
+gemini-conversation-*.json
+
+# Manual backups
+*.orig
+*~
